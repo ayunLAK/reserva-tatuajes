@@ -320,6 +320,64 @@
         display: block; margin-top: 14px; font-size: 0.92rem; color: var(--ink-soft);
       }
 
+      /* Paradoja Ephemeral Ink */
+      .paradox {
+        background: #111110;
+        color: #f7f5ef;
+        border: 1px solid #111110;
+        box-shadow: var(--shadow);
+        text-align: center;
+        padding: clamp(30px, 7vw, 54px) clamp(22px, 6vw, 64px);
+        margin: 0 0 24px;
+      }
+      .paradox-name {
+        font-family: var(--font-display);
+        font-size: clamp(1.35rem, 5vw, 2rem);
+        letter-spacing: 0.18em;
+        line-height: 1.2;
+        margin: 0 0 10px;
+      }
+      .paradox-tagline {
+        font-family: var(--font-display);
+        font-size: clamp(1.05rem, 3.8vw, 1.3rem);
+        line-height: 1.35;
+        color: #d8d3c8;
+        margin: 0;
+      }
+      .paradox-rule {
+        width: 72px;
+        height: 1px;
+        background: #8f897d;
+        margin: 26px auto;
+        position: relative;
+      }
+      .paradox-rule::after {
+        content: "";
+        width: 7px;
+        height: 7px;
+        background: #111110;
+        border: 1px solid #c9c2b4;
+        transform: rotate(45deg);
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        translate: -50% -50%;
+      }
+      .paradox blockquote {
+        font-family: var(--font-display);
+        font-size: clamp(1.3rem, 5.2vw, 2rem);
+        line-height: 1.5;
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      .paradox-closing {
+        color: #ded9ce;
+        font-size: clamp(1rem, 3.6vw, 1.12rem);
+        line-height: 1.65;
+        max-width: 680px;
+        margin: 24px auto 0;
+      }
+
       footer { padding: 52px 0 110px; text-align: center; color: var(--ink-soft); font-size: 0.92rem; }
       @media (min-width: 760px) { footer { padding-bottom: 34px; } }
       footer a { font-weight: 600; }
@@ -451,6 +509,13 @@
       <!-- ================= ARMA TU MENSAJE ================= -->
       <section id="mensaje">
         <div class="sec-head"><span class="sec-num">04</span><h2>Arma tu mensaje</h2></div>
+        <div class="paradox">
+          <p class="paradox-name">EPHEMERAL INK</p>
+          <p class="paradox-tagline">Tinta permanente para un instante</p>
+          <div class="paradox-rule" aria-hidden="true"></div>
+          <blockquote>«Antes de nosotros, la eternidad. Después de nosotros, la eternidad. Tiempo somos entre dos eternidades.»</blockquote>
+          <p class="paradox-closing">Por eso el tatuaje es permanente: frente a la edad del universo, somos un instante, y ese instante merece quedar marcado.</p>
+        </div>
         <div class="builder">
           <h3>Tu cotización en un solo mensaje</h3>
           <p>Llena lo que sepas de tu idea y abre WhatsApp con el mensaje ya escrito. Solo falta que adjuntes tus referencias.</p>
